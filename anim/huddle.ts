@@ -165,7 +165,7 @@ const bursts: number[] = [];
   let i = 0, b = 0;
   const groups: number[] = [];
   while (i < tokens.length) { groups.push(Math.min(sizes[b % 6], tokens.length - i)); i += sizes[b++ % 6]; }
-  const step = 1.45 / groups.length;
+  const step = 1.25 / groups.length;
   i = 0;
   groups.forEach((n, g) => {
     const start = 8.3 + g * step;
@@ -180,15 +180,15 @@ const shown = (t: number, l: number) => {
 };
 const newest = (t: number) => [...tokens].reverse().find((k) => k.t <= t);
 const streamBob = (t: number) => {
-  if (t < 8.3 || t > 9.95) return 0;
+  if (t < 8.3 || t > 9.7) return 0;
   const b = [...bursts].reverse().find((v) => v <= t);
-  return b === undefined ? 0 : arch(t, b, b + 1.45 / bursts.length);
+  return b === undefined ? 0 : arch(t, b, b + 1.25 / bursts.length);
 };
 
 // ---------- avatar motion ----------
 type Pose = { x: number; y: number; size: number; sx: number; sy: number; rot: number };
 const END = 10.1;
-const SPOTS = [{ x: 318, y: 372, sway: 18 }, { x: 512, y: 222, sway: 0 }, { x: 706, y: 372, sway: -18 }];
+const SPOTS = [{ x: 276, y: 372, sway: 18 }, { x: 512, y: 222, sway: 0 }, { x: 748, y: 372, sway: -18 }];
 const grow = (t: number) => ramp(t, 2.0, 2.3) * (1 - ramp(t, 10.8, 11.2));
 function dest(t: number, i: number, where: "row" | "stack") {
   if (where === "stack") return { x: 958 + i * 18, y: 40.5, size: 28 };
@@ -264,7 +264,7 @@ function target(t: number, i: number): { x: number; y: number } | null {
   if (t >= 6.7 && t < 7.34) return i === SENDER ? { x: 842, y: 529 } : face(SENDER);
   if (t >= 8.0 && t < 8.3) return { x: 160, y: 196 };
   if (t >= 10.2) return { x: 512, y: 300 };
-  if (t >= 8.3 && t < 9.95) return newest(t) ?? { x: 160, y: 196 };
+  if (t >= 8.3 && t < 9.7) return newest(t) ?? { x: 160, y: 196 };
   return null;
 }
 /** Pupil offset per frame in icon units, eased so eyes glide rather than jump. */
@@ -378,7 +378,7 @@ for (const s of ["first 0.6s", "total 2.8s"]) {
   chips.push(...bordered(cx, 378, w, 20, 10, "#f9fafb"), text(s, cx + 8, 392, "inter", 11.5, { color: "#6b7280" }));
   cx += w + 6;
 }
-ui.push(group(chips, { op: (t) => ramp(t, 9.8, 10.0) }, true));
+ui.push(group(chips, { op: (t) => ramp(t, 9.55, 9.75) }, true));
 
 // ---------- composer ----------
 const dyn = (x: number, w: number, top: (t: number) => number, h: (t: number) => number, r: number, c: string, a = 1) =>

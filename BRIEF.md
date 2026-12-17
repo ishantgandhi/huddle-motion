@@ -167,7 +167,10 @@ Icons rest small (22px in the presence row, 28px in the top stack). When they ac
 | 5.6–6.7 | Panda types line 3. |
 | 7.0–7.25 | Panda squashes and hits send. |
 | 7.3–8.0 | The prompt rises into the chat. All three hop together with happy arc eyes. |
-| 8.0–10.8 | `…`, then the answer streams from 8.3. All three bob gently on each token. |
-| 10.8–11.3 | Stats chips fade in; icons settle. |
-| 11.3–11.9 | All three do a small hop while the scene fades to pure white. |
-| 11.9–12.0 | Pure white, so frame 12.0 equals frame 0.0. |
+| 8.0–9.55 | `…`, then the answer streams from 8.3. All three bob gently on each token. |
+| 9.55–10.0 | Stats chips fade in; a short hold. |
+| 10.0–10.35 | The whole chat UI fades away. |
+| 10.1–10.65 | A big "Huddle" (Schoolbell 120px, `#1a1a1a`) springs in at the centre. The three icons leap from the presence row to spots around it: Otter left, Fox on top, Panda right, 88px each. |
+| 10.65–11.6 | The icons keep bouncing around the word with squash on each landing. Happy arc eyes from 11.0. |
+| 11.6–11.93 | Word and icons fade to pure white. |
+| 11.93–12.0 | Pure white, so frame 12.0 equals frame 0.0. |
