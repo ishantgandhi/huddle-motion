@@ -1,6 +1,6 @@
 {
   "documentId": "huddle-loop",
-  "revision": "sha256:be2cac26df7b46cf869d6543de30fa86bb82aa00ee3a39c914233691bcc47401",
+  "revision": "sha256:037c31600ebe8a066a6d07e9f1caf539705b7baa4f17384ba420f286ddfed09b",
   "contractVersions": {
     "critique": "semantic-critique.v1",
     "corpus": "lottie-fidelity-corpus.v1",
@@ -17,7 +17,7 @@
   "samples": [
     {
       "tick": 0,
-      "score": 126000,
+      "score": 129750,
       "reasons": [
         "first-visible",
         "hold",
@@ -49,7 +49,7 @@
       "sampledFor": "marker:type"
     },
     {
-      "tick": 1032,
+      "tick": 1392,
       "score": 48310,
       "reasons": [
         "hold",
@@ -88,9 +88,8 @@
     },
     {
       "tick": 2280,
-      "score": 24630,
+      "score": 22640,
       "reasons": [
-        "hold",
         "keyframe-landing",
         "marker",
         "transition-midpoint"
@@ -98,8 +97,8 @@
       "sampledFor": "marker:stream"
     },
     {
-      "tick": 2616,
-      "score": 28100,
+      "tick": 2376,
+      "score": 24800,
       "reasons": [
         "keyframe-landing",
         "marker",
@@ -108,8 +107,18 @@
       "sampledFor": "marker:stats"
     },
     {
+      "tick": 2688,
+      "score": 28340,
+      "reasons": [
+        "keyframe-landing",
+        "marker",
+        "transition-midpoint"
+      ],
+      "sampledFor": "marker:end"
+    },
+    {
       "tick": 2872,
-      "score": 110490,
+      "score": 116490,
       "reasons": [
         "hold",
         "keyframe-landing",
@@ -147,10 +156,10 @@
       "rendererDiagnostics": []
     },
     {
-      "tick": 1032,
-      "frame": 129,
-      "timeSeconds": 4.3,
-      "label": "tick 1032 · frame 129.000 · 4.300s",
+      "tick": 1392,
+      "frame": 174,
+      "timeSeconds": 5.8,
+      "label": "tick 1392 · frame 174.000 · 5.800s",
       "backgroundId": "checker",
       "rendererDiagnostics": []
     },
@@ -187,10 +196,18 @@
       "rendererDiagnostics": []
     },
     {
-      "tick": 2616,
-      "frame": 327,
-      "timeSeconds": 10.9,
-      "label": "tick 2616 · frame 327.000 · 10.900s",
+      "tick": 2376,
+      "frame": 297,
+      "timeSeconds": 9.9,
+      "label": "tick 2376 · frame 297.000 · 9.900s",
+      "backgroundId": "checker",
+      "rendererDiagnostics": []
+    },
+    {
+      "tick": 2688,
+      "frame": 336,
+      "timeSeconds": 11.2,
+      "label": "tick 2688 · frame 336.000 · 11.200s",
       "backgroundId": "checker",
       "rendererDiagnostics": []
     },
@@ -204,11 +221,11 @@
     }
   ],
   "rendererCounts": {
-    "render.duration": 10,
-    "render.temporary_surface_estimate": 10,
-    "render.graph": 10,
-    "render.static_picture_hit": 9,
-    "text.shaping_fallback": 171
+    "render.duration": 11,
+    "render.temporary_surface_estimate": 11,
+    "render.graph": 11,
+    "render.static_picture_hit": 10,
+    "text.shaping_fallback": 172
   },
   "contactSheet": {
     "width": 1584,
@@ -272,7 +289,7 @@
           "transparentRgbLeakPixels": 0
         },
         {
-          "tick": 1032,
+          "tick": 1392,
           "blank": false,
           "coverage": 1,
           "alphaBounds": {
@@ -282,9 +299,9 @@
             "bottom": 287
           },
           "edgeClipped": true,
-          "minimumLuminance": 0.06386196078431373,
+          "minimumLuminance": 0.06666666666666667,
           "maximumLuminance": 0.9999999999999999,
-          "contrastRange": 0.9361380392156862,
+          "contrastRange": 0.9333333333333332,
           "semiTransparentEdgeRatio": 0,
           "transparentRgbLeakPixels": 0
         },
@@ -357,7 +374,7 @@
           "transparentRgbLeakPixels": 0
         },
         {
-          "tick": 2616,
+          "tick": 2376,
           "blank": false,
           "coverage": 1,
           "alphaBounds": {
@@ -367,9 +384,26 @@
             "bottom": 287
           },
           "edgeClipped": true,
-          "minimumLuminance": 0.06386196078431373,
+          "minimumLuminance": 0.06666666666666667,
           "maximumLuminance": 0.9999999999999999,
-          "contrastRange": 0.9361380392156862,
+          "contrastRange": 0.9333333333333332,
+          "semiTransparentEdgeRatio": 0,
+          "transparentRgbLeakPixels": 0
+        },
+        {
+          "tick": 2688,
+          "blank": false,
+          "coverage": 1,
+          "alphaBounds": {
+            "left": 0,
+            "top": 0,
+            "right": 511,
+            "bottom": 287
+          },
+          "edgeClipped": true,
+          "minimumLuminance": 0.06274509803921569,
+          "maximumLuminance": 0.9999999999999999,
+          "contrastRange": 0.9372549019607842,
           "semiTransparentEdgeRatio": 0,
           "transparentRgbLeakPixels": 0
         },
@@ -395,32 +429,32 @@
         {
           "fromTick": 0,
           "toTick": 72,
-          "energy": 0.0033449193750851036,
-          "luminanceDelta": 0.005255115267316812,
+          "energy": 0.003344640129272195,
+          "luminanceDelta": 0.005254692611492473,
           "frozen": false,
           "flash": false
         },
         {
           "fromTick": 72,
           "toTick": 600,
-          "energy": 0.008852531084048203,
-          "luminanceDelta": 0.00585989035475587,
+          "energy": 0.008852251838235294,
+          "luminanceDelta": 0.005860313010580209,
           "frozen": false,
           "flash": false
         },
         {
           "fromTick": 600,
-          "toTick": 1032,
-          "energy": 0.007599774528952206,
-          "luminanceDelta": 0.0007254493942752127,
+          "toTick": 1392,
+          "energy": 0.010013229602822032,
+          "luminanceDelta": 0.0013841435982742123,
           "frozen": false,
           "flash": false
         },
         {
-          "fromTick": 1032,
+          "fromTick": 1392,
           "toTick": 1728,
-          "energy": 0.009146377463745916,
-          "luminanceDelta": 0.0008255836769136549,
+          "energy": 0.006004210494961874,
+          "luminanceDelta": 0.00016688947291465528,
           "frozen": false,
           "flash": false
         },
@@ -443,32 +477,40 @@
         {
           "fromTick": 1776,
           "toTick": 2280,
-          "energy": 0.015567741310934096,
-          "luminanceDelta": 0.002048580516453735,
+          "energy": 0.017112163468903187,
+          "luminanceDelta": 0.004033896330171705,
           "frozen": false,
           "flash": false
         },
         {
           "fromTick": 2280,
-          "toTick": 2616,
-          "energy": 0.003977484277130992,
-          "luminanceDelta": 0.0019254077893019472,
+          "toTick": 2376,
+          "energy": 0.0013756845511642157,
+          "luminanceDelta": 0.000578961551312096,
           "frozen": false,
           "flash": false
         },
         {
-          "fromTick": 2616,
+          "fromTick": 2376,
+          "toTick": 2688,
+          "energy": 0.029217156969124455,
+          "luminanceDelta": 0.001411801300445381,
+          "frozen": false,
+          "flash": false
+        },
+        {
+          "fromTick": 2688,
           "toTick": 2872,
-          "energy": 0.013879653830933415,
-          "luminanceDelta": 0.018798631450686387,
+          "energy": 0.015535375391476034,
+          "luminanceDelta": 0.020849302326859886,
           "frozen": false,
           "flash": false
         }
       ],
       "loopSeamDifference": 0,
-      "renderTimingP50Ms": 209.35562500000015,
-      "renderTimingP95Ms": 5065.58625,
-      "temporarySurfaceMaxBytes": 10616832,
+      "renderTimingP50Ms": 282.18666699999994,
+      "renderTimingP95Ms": 4393.976167,
+      "temporarySurfaceMaxBytes": 11206656,
       "rendererWarningCount": 0,
       "rendererErrorCount": 0,
       "loopSeam": {
@@ -483,7 +525,7 @@
       "geometry": {
         "frames": 360,
         "frameStepTicks": 8,
-        "nodes": 159,
+        "nodes": 162,
         "uncheckedNodes": 13
       }
     },
@@ -526,14 +568,14 @@
       {
         "code": "motion.shake",
         "severity": "warning",
-        "message": "\"ellipse.102\" twitches between ticks 504 and 536: its position turns back on most of its steps within 2.1px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "message": "\"ellipse.102\" twitches between ticks 504 and 2208: its position turns back on most of its steps within 2.1px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
         "ticks": [
           504,
-          536
+          2208
         ],
         "evidence": {
           "channel": "position",
-          "turnsPerWindow": 4,
+          "turnsPerWindow": 6,
           "range": 2.106
         },
         "nodeIds": [
@@ -549,14 +591,14 @@
       {
         "code": "motion.shake",
         "severity": "warning",
-        "message": "\"ellipse.104\" twitches between ticks 504 and 536: its position turns back on most of its steps within 2.1px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "message": "\"ellipse.104\" twitches between ticks 504 and 2208: its position turns back on most of its steps within 2.1px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
         "ticks": [
           504,
-          536
+          2208
         ],
         "evidence": {
           "channel": "position",
-          "turnsPerWindow": 4,
+          "turnsPerWindow": 6,
           "range": 2.106
         },
         "nodeIds": [
@@ -572,38 +614,130 @@
       {
         "code": "motion.shake",
         "severity": "warning",
-        "message": "\"group.149\" twitches between ticks 1992 and 2616: its position turns back on most of its steps within 3.5px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "message": "\"ellipse.113\" twitches between ticks 2072 and 2208: its position turns back on most of its steps within 1.9px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
         "ticks": [
-          1992,
-          2616
+          2072,
+          2208
         ],
         "evidence": {
           "channel": "position",
-          "turnsPerWindow": 5,
-          "range": 3.47
+          "turnsPerWindow": 6,
+          "range": 1.897
         },
         "nodeIds": [
-          "group.149"
+          "ellipse.113"
         ],
         "region": {
-          "x": 209.7,
-          "y": 562.4,
-          "width": 50.7,
-          "height": 54.9
+          "x": 1214.5,
+          "y": 33.2,
+          "width": 3.1,
+          "height": 3.1
         }
       },
       {
         "code": "motion.shake",
         "severity": "warning",
-        "message": "\"group.160\" twitches between ticks 1992 and 2616: its position turns back on most of its steps within 3.5px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "message": "\"ellipse.115\" twitches between ticks 2072 and 2208: its position turns back on most of its steps within 1.9px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
         "ticks": [
-          1992,
-          2616
+          2072,
+          2208
         ],
         "evidence": {
           "channel": "position",
-          "turnsPerWindow": 5,
-          "range": 3.47
+          "turnsPerWindow": 6,
+          "range": 1.897
+        },
+        "nodeIds": [
+          "ellipse.115"
+        ],
+        "region": {
+          "x": 1223.3,
+          "y": 33.1,
+          "width": 3.1,
+          "height": 3.1
+        }
+      },
+      {
+        "code": "motion.shake",
+        "severity": "warning",
+        "message": "\"ellipse.124\" twitches between ticks 2072 and 2208: its position turns back on most of its steps within 2.8px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "ticks": [
+          2072,
+          2208
+        ],
+        "evidence": {
+          "channel": "position",
+          "turnsPerWindow": 6,
+          "range": 2.776
+        },
+        "nodeIds": [
+          "ellipse.124"
+        ],
+        "region": {
+          "x": 1237.3,
+          "y": 31.9,
+          "width": 3.6,
+          "height": 3.6
+        }
+      },
+      {
+        "code": "motion.shake",
+        "severity": "warning",
+        "message": "\"ellipse.126\" twitches between ticks 2072 and 2208: its position turns back on most of its steps within 2.8px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "ticks": [
+          2072,
+          2208
+        ],
+        "evidence": {
+          "channel": "position",
+          "turnsPerWindow": 6,
+          "range": 2.776
+        },
+        "nodeIds": [
+          "ellipse.126"
+        ],
+        "region": {
+          "x": 1246.1,
+          "y": 32.2,
+          "width": 3.6,
+          "height": 3.6
+        }
+      },
+      {
+        "code": "motion.shake",
+        "severity": "warning",
+        "message": "\"group.149\" twitches between ticks 1944 and 2280: its position turns back on most of its steps within 3.6px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "ticks": [
+          1944,
+          2280
+        ],
+        "evidence": {
+          "channel": "position",
+          "turnsPerWindow": 10,
+          "range": 3.593
+        },
+        "nodeIds": [
+          "group.149"
+        ],
+        "region": {
+          "x": 209.8,
+          "y": 560.6,
+          "width": 51.6,
+          "height": 55.4
+        }
+      },
+      {
+        "code": "motion.shake",
+        "severity": "warning",
+        "message": "\"group.160\" twitches between ticks 1992 and 2280: its position turns back on most of its steps within 3.4px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "ticks": [
+          1992,
+          2280
+        ],
+        "evidence": {
+          "channel": "position",
+          "turnsPerWindow": 10,
+          "range": 3.416
         },
         "nodeIds": [
           "group.160"
@@ -618,15 +752,15 @@
       {
         "code": "motion.shake",
         "severity": "warning",
-        "message": "\"group.171\" twitches between ticks 1976 and 2616: its position turns back on most of its steps within 3.5px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "message": "\"group.171\" twitches between ticks 1976 and 2280: its position turns back on most of its steps within 3.4px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
         "ticks": [
           1976,
-          2616
+          2280
         ],
         "evidence": {
           "channel": "position",
-          "turnsPerWindow": 5,
-          "range": 3.47
+          "turnsPerWindow": 10,
+          "range": 3.376
         },
         "nodeIds": [
           "group.171"
@@ -686,52 +820,6 @@
           "y": 646.8,
           "width": 79,
           "height": 13.1
-        }
-      },
-      {
-        "code": "layout.pass_through",
-        "severity": "warning",
-        "message": "\"path.101\" comes to rest at tick 2376 overlapping \"ellipse.94\" by 37%, though they were clear of each other before: one has run into the other.",
-        "ticks": [
-          2352,
-          2376
-        ],
-        "evidence": {
-          "overlap": 0.37,
-          "atRest": true
-        },
-        "nodeIds": [
-          "path.101",
-          "ellipse.94"
-        ],
-        "region": {
-          "x": 1192.4,
-          "y": 32,
-          "width": 5.1,
-          "height": 3.2
-        }
-      },
-      {
-        "code": "layout.pass_through",
-        "severity": "warning",
-        "message": "\"path.103\" comes to rest at tick 2376 overlapping \"ellipse.94\" by 36%, though they were clear of each other before: one has run into the other.",
-        "ticks": [
-          2352,
-          2376
-        ],
-        "evidence": {
-          "overlap": 0.36,
-          "atRest": true
-        },
-        "nodeIds": [
-          "path.103",
-          "ellipse.94"
-        ],
-        "region": {
-          "x": 1198.2,
-          "y": 32.2,
-          "width": 5.4,
-          "height": 3
         }
       },
       {
@@ -908,11 +996,11 @@
         "category": "motion-continuity",
         "severity": "warning",
         "confidence": 0.95,
-        "summary": "\"ellipse.102\" twitches between ticks 504 and 536: its position turns back on most of its steps within 2.1px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "summary": "\"ellipse.102\" twitches between ticks 504 and 2208: its position turns back on most of its steps within 2.1px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
         "evidence": {
           "ticks": [
             504,
-            536
+            2208
           ],
           "regions": [
             {
@@ -925,7 +1013,7 @@
           ],
           "facts": {
             "channel": "position",
-            "turnsPerWindow": 4,
+            "turnsPerWindow": 6,
             "range": 2.106,
             "nodeIds": "ellipse.102"
           }
@@ -937,11 +1025,11 @@
         "category": "motion-continuity",
         "severity": "warning",
         "confidence": 0.95,
-        "summary": "\"ellipse.104\" twitches between ticks 504 and 536: its position turns back on most of its steps within 2.1px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "summary": "\"ellipse.104\" twitches between ticks 504 and 2208: its position turns back on most of its steps within 2.1px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
         "evidence": {
           "ticks": [
             504,
-            536
+            2208
           ],
           "regions": [
             {
@@ -954,7 +1042,7 @@
           ],
           "facts": {
             "channel": "position",
-            "turnsPerWindow": 4,
+            "turnsPerWindow": 6,
             "range": 2.106,
             "nodeIds": "ellipse.104"
           }
@@ -966,26 +1054,26 @@
         "category": "motion-continuity",
         "severity": "warning",
         "confidence": 0.95,
-        "summary": "\"group.149\" twitches between ticks 1992 and 2616: its position turns back on most of its steps within 3.5px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "summary": "\"ellipse.113\" twitches between ticks 2072 and 2208: its position turns back on most of its steps within 1.9px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
         "evidence": {
           "ticks": [
-            1992,
-            2616
+            2072,
+            2208
           ],
           "regions": [
             {
-              "x": 209.7,
-              "y": 562.4,
-              "width": 50.7,
-              "height": 54.9,
+              "x": 1214.5,
+              "y": 33.2,
+              "width": 3.1,
+              "height": 3.1,
               "coordinateSpace": "pixels"
             }
           ],
           "facts": {
             "channel": "position",
-            "turnsPerWindow": 5,
-            "range": 3.47,
-            "nodeIds": "group.149"
+            "turnsPerWindow": 6,
+            "range": 1.897,
+            "nodeIds": "ellipse.113"
           }
         },
         "source": "deterministic"
@@ -995,11 +1083,127 @@
         "category": "motion-continuity",
         "severity": "warning",
         "confidence": 0.95,
-        "summary": "\"group.160\" twitches between ticks 1992 and 2616: its position turns back on most of its steps within 3.5px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "summary": "\"ellipse.115\" twitches between ticks 2072 and 2208: its position turns back on most of its steps within 1.9px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "evidence": {
+          "ticks": [
+            2072,
+            2208
+          ],
+          "regions": [
+            {
+              "x": 1223.3,
+              "y": 33.1,
+              "width": 3.1,
+              "height": 3.1,
+              "coordinateSpace": "pixels"
+            }
+          ],
+          "facts": {
+            "channel": "position",
+            "turnsPerWindow": 6,
+            "range": 1.897,
+            "nodeIds": "ellipse.115"
+          }
+        },
+        "source": "deterministic"
+      },
+      {
+        "id": "motion.shake:6",
+        "category": "motion-continuity",
+        "severity": "warning",
+        "confidence": 0.95,
+        "summary": "\"ellipse.124\" twitches between ticks 2072 and 2208: its position turns back on most of its steps within 2.8px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "evidence": {
+          "ticks": [
+            2072,
+            2208
+          ],
+          "regions": [
+            {
+              "x": 1237.3,
+              "y": 31.9,
+              "width": 3.6,
+              "height": 3.6,
+              "coordinateSpace": "pixels"
+            }
+          ],
+          "facts": {
+            "channel": "position",
+            "turnsPerWindow": 6,
+            "range": 2.776,
+            "nodeIds": "ellipse.124"
+          }
+        },
+        "source": "deterministic"
+      },
+      {
+        "id": "motion.shake:7",
+        "category": "motion-continuity",
+        "severity": "warning",
+        "confidence": 0.95,
+        "summary": "\"ellipse.126\" twitches between ticks 2072 and 2208: its position turns back on most of its steps within 2.8px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "evidence": {
+          "ticks": [
+            2072,
+            2208
+          ],
+          "regions": [
+            {
+              "x": 1246.1,
+              "y": 32.2,
+              "width": 3.6,
+              "height": 3.6,
+              "coordinateSpace": "pixels"
+            }
+          ],
+          "facts": {
+            "channel": "position",
+            "turnsPerWindow": 6,
+            "range": 2.776,
+            "nodeIds": "ellipse.126"
+          }
+        },
+        "source": "deterministic"
+      },
+      {
+        "id": "motion.shake:8",
+        "category": "motion-continuity",
+        "severity": "warning",
+        "confidence": 0.95,
+        "summary": "\"group.149\" twitches between ticks 1944 and 2280: its position turns back on most of its steps within 3.6px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "evidence": {
+          "ticks": [
+            1944,
+            2280
+          ],
+          "regions": [
+            {
+              "x": 209.8,
+              "y": 560.6,
+              "width": 51.6,
+              "height": 55.4,
+              "coordinateSpace": "pixels"
+            }
+          ],
+          "facts": {
+            "channel": "position",
+            "turnsPerWindow": 10,
+            "range": 3.593,
+            "nodeIds": "group.149"
+          }
+        },
+        "source": "deterministic"
+      },
+      {
+        "id": "motion.shake:9",
+        "category": "motion-continuity",
+        "severity": "warning",
+        "confidence": 0.95,
+        "summary": "\"group.160\" twitches between ticks 1992 and 2280: its position turns back on most of its steps within 3.4px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
         "evidence": {
           "ticks": [
             1992,
-            2616
+            2280
           ],
           "regions": [
             {
@@ -1012,23 +1216,23 @@
           ],
           "facts": {
             "channel": "position",
-            "turnsPerWindow": 5,
-            "range": 3.47,
+            "turnsPerWindow": 10,
+            "range": 3.416,
             "nodeIds": "group.160"
           }
         },
         "source": "deterministic"
       },
       {
-        "id": "motion.shake:6",
+        "id": "motion.shake:10",
         "category": "motion-continuity",
         "severity": "warning",
         "confidence": 0.95,
-        "summary": "\"group.171\" twitches between ticks 1976 and 2616: its position turns back on most of its steps within 3.5px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
+        "summary": "\"group.171\" twitches between ticks 1976 and 2280: its position turns back on most of its steps within 3.4px. Keyed noise reads as a glitch; hold it still, or give the motion a clear swing and rhythm.",
         "evidence": {
           "ticks": [
             1976,
-            2616
+            2280
           ],
           "regions": [
             {
@@ -1041,15 +1245,15 @@
           ],
           "facts": {
             "channel": "position",
-            "turnsPerWindow": 5,
-            "range": 3.47,
+            "turnsPerWindow": 10,
+            "range": 3.376,
             "nodeIds": "group.171"
           }
         },
         "source": "deterministic"
       },
       {
-        "id": "layout.pass_through:7",
+        "id": "layout.pass_through:11",
         "category": "spacing-alignment",
         "severity": "warning",
         "confidence": 0.9,
@@ -1079,7 +1283,7 @@
         "source": "deterministic"
       },
       {
-        "id": "layout.pass_through:8",
+        "id": "layout.pass_through:12",
         "category": "spacing-alignment",
         "severity": "warning",
         "confidence": 0.9,
@@ -1109,63 +1313,7 @@
         "source": "deterministic"
       },
       {
-        "id": "layout.pass_through:9",
-        "category": "spacing-alignment",
-        "severity": "warning",
-        "confidence": 0.9,
-        "summary": "\"path.101\" comes to rest at tick 2376 overlapping \"ellipse.94\" by 37%, though they were clear of each other before: one has run into the other.",
-        "evidence": {
-          "ticks": [
-            2352,
-            2376
-          ],
-          "regions": [
-            {
-              "x": 1192.4,
-              "y": 32,
-              "width": 5.1,
-              "height": 3.2,
-              "coordinateSpace": "pixels"
-            }
-          ],
-          "facts": {
-            "overlap": 0.37,
-            "atRest": true,
-            "nodeIds": "path.101,ellipse.94"
-          }
-        },
-        "source": "deterministic"
-      },
-      {
-        "id": "layout.pass_through:10",
-        "category": "spacing-alignment",
-        "severity": "warning",
-        "confidence": 0.9,
-        "summary": "\"path.103\" comes to rest at tick 2376 overlapping \"ellipse.94\" by 36%, though they were clear of each other before: one has run into the other.",
-        "evidence": {
-          "ticks": [
-            2352,
-            2376
-          ],
-          "regions": [
-            {
-              "x": 1198.2,
-              "y": 32.2,
-              "width": 5.4,
-              "height": 3,
-              "coordinateSpace": "pixels"
-            }
-          ],
-          "facts": {
-            "overlap": 0.36,
-            "atRest": true,
-            "nodeIds": "path.103,ellipse.94"
-          }
-        },
-        "source": "deterministic"
-      },
-      {
-        "id": "layout.pass_through:11",
+        "id": "layout.pass_through:13",
         "category": "spacing-alignment",
         "severity": "warning",
         "confidence": 0.9,
@@ -1193,7 +1341,7 @@
         "source": "deterministic"
       },
       {
-        "id": "layout.pass_through:12",
+        "id": "layout.pass_through:14",
         "category": "spacing-alignment",
         "severity": "warning",
         "confidence": 0.9,
@@ -1221,7 +1369,7 @@
         "source": "deterministic"
       },
       {
-        "id": "layout.pass_through:13",
+        "id": "layout.pass_through:15",
         "category": "spacing-alignment",
         "severity": "warning",
         "confidence": 0.9,
@@ -1249,7 +1397,7 @@
         "source": "deterministic"
       },
       {
-        "id": "layout.pass_through:14",
+        "id": "layout.pass_through:16",
         "category": "spacing-alignment",
         "severity": "warning",
         "confidence": 0.9,
@@ -1277,7 +1425,7 @@
         "source": "deterministic"
       },
       {
-        "id": "geometry.not_checked:15",
+        "id": "geometry.not_checked:17",
         "category": "design-hierarchy",
         "severity": "info",
         "confidence": 0.9,
@@ -1302,8 +1450,8 @@
       "interactive": null
     },
     "download": {
-      "documentBytes": 1012644,
-      "documentGzipBytes": 104249,
+      "documentBytes": 1029367,
+      "documentGzipBytes": 104370,
       "assets": [
         {
           "id": "inter",
@@ -1321,7 +1469,7 @@
           "bytes": 48904
         }
       ],
-      "totalBytes": 1216937
+      "totalBytes": 1217058
     },
     "counted": {
       "frames": 359,
@@ -1341,17 +1489,17 @@
         "size": "1280x720",
         "fps": 30,
         "frameMs": {
-          "p50": 4.4,
-          "p95": 7.9,
-          "max": 9
+          "p50": 4.2,
+          "p95": 7.7,
+          "max": 9.3
         },
         "cpuMs": {
-          "p50": 4.1,
+          "p50": 3.8,
           "p95": 7.4
         },
         "gpuMs": {
           "p50": 2.9,
-          "p95": 4.5
+          "p95": 4.8
         },
         "drawn": 1,
         "resolution": 1,
@@ -1361,10 +1509,10 @@
         "slowTicks": [],
         "gpuTime": {
           "composite": 0.13,
-          "samples": 0.24,
-          "clear": 0.3,
-          "copy": 0.26,
-          "draws": 0.07
+          "samples": 0.25,
+          "clear": 0.31,
+          "copy": 0.25,
+          "draws": 0.06
         },
         "hotspots": []
       },
@@ -1376,12 +1524,12 @@
         "size": "1280x720",
         "fps": 30,
         "frameMs": {
-          "p50": 11.2,
-          "p95": 26.7,
-          "max": 31.6
+          "p50": 9.4,
+          "p95": 26.6,
+          "max": 29.3
         },
         "cpuMs": {
-          "p50": 10.6,
+          "p50": 8.9,
           "p95": 26.2
         },
         "gpuMs": {
@@ -1396,12 +1544,12 @@
         "slowTicks": [],
         "gpuTime": {
           "fill": 0.03,
-          "composite": 0.2,
+          "composite": 0.19,
           "samples": 0.07,
           "clear": 0.12,
           "copy": 0.43,
           "allocate": 0.03,
-          "draws": 0.13
+          "draws": 0.12
         },
         "hotspots": []
       },
@@ -1413,13 +1561,13 @@
         "size": "1280x720",
         "fps": 30,
         "frameMs": {
-          "p50": 13.9,
-          "p95": 27.6,
-          "max": 74.9
+          "p50": 12.8,
+          "p95": 26.8,
+          "max": 56.7
         },
         "cpuMs": {
-          "p50": 10.8,
-          "p95": 25.7
+          "p50": 9.2,
+          "p95": 25.5
         },
         "gpuMs": {
           "p50": 11.3,
@@ -1433,17 +1581,17 @@
         "slowTicks": [
           8,
           64,
-          2744,
-          2752
+          2408,
+          2432
         ],
         "gpuTime": {
           "fill": 0.03,
-          "composite": 0.2,
+          "composite": 0.19,
           "samples": 0.07,
           "clear": 0.12,
           "copy": 0.43,
           "allocate": 0.03,
-          "draws": 0.13
+          "draws": 0.12
         },
         "hotspots": []
       },
@@ -1455,16 +1603,16 @@
         "size": "824x464",
         "fps": 30,
         "frameMs": {
-          "p50": 17.7,
-          "p95": 41.2,
-          "max": 43.7
+          "p50": 15.1,
+          "p95": 40.8,
+          "max": 45.6
         },
         "cpuMs": {
-          "p50": 17.1,
-          "p95": 40.5
+          "p50": 14.5,
+          "p95": 40.2
         },
         "gpuMs": {
-          "p50": 5.5,
+          "p50": 5.4,
           "p95": 8
         },
         "drawn": 1,
@@ -1473,11 +1621,11 @@
         "gpuBound": false,
         "verdict": "holds",
         "slowTicks": [
-          2560,
-          2648,
-          2744,
-          2752,
-          2784
+          2296,
+          2304,
+          2464,
+          2472,
+          2480
         ],
         "gpuTime": {
           "fill": 0.03,
@@ -1486,7 +1634,7 @@
           "clear": 0.08,
           "copy": 0.31,
           "allocate": 0.03,
-          "draws": 0.28
+          "draws": 0.27
         },
         "hotspots": []
       },
@@ -1498,12 +1646,12 @@
         "size": "780x439",
         "fps": 30,
         "frameMs": {
-          "p50": 4.3,
-          "p95": 7.7,
-          "max": 8.9
+          "p50": 4,
+          "p95": 7.6,
+          "max": 9.2
         },
         "cpuMs": {
-          "p50": 4.1,
+          "p50": 3.8,
           "p95": 7.4
         },
         "gpuMs": {
@@ -1518,15 +1666,15 @@
         "slowTicks": [],
         "gpuTime": {
           "composite": 0.12,
-          "samples": 0.22,
-          "clear": 0.27,
+          "samples": 0.23,
+          "clear": 0.28,
           "copy": 0.23,
-          "draws": 0.16
+          "draws": 0.15
         },
         "hotspots": []
       }
     ],
-    "gpuMemoryBytes": 130465792,
+    "gpuMemoryBytes": 121241600,
     "notDrawn": {},
     "calibration": "2026-10-20, 125 runs of 25 documents"
   }
