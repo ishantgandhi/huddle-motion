@@ -1,0 +1,13 @@
+- [x] 1.1 Repo setup
+- [x] 1.2 Install Clayzo and sign in
+- [ ] 1.3 Check agent sees its skills
+- [x] 2.1 Write the brief
+- [x] 2.2 First generation
+- [x] 2.3 Review frames and fix
+- [ ] 3.1 Cursor reaction
+- [ ] 3.2 Embed live in the page
+- [ ] 3.3 Compare weight to the demo GIF
+- [ ] 4.1 Export MP4
+- [ ] 5.1 Deploy the page
+- [ ] 5.2 Add to Huddle README and resume bullets
+- [ ] 5.3 Send the link
